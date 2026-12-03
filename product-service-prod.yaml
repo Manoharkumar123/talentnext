@@ -11,6 +11,9 @@ spring:
         #url: jdbc:h2:mem:prodmphasisdb
         username: root
         password: manohar
+        hikari:
+          maximum-pool-size: 10
+          connection-timeout: 1000
        # driver-class-name:
 
     jpa:
