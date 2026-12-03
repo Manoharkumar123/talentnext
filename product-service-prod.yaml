@@ -14,7 +14,7 @@ spring:
        # driver-class-name:
 
     jpa:
-       properties:
+      properties:
           hibernate:
                 show_sql: true
                 format_sql: true
@@ -23,3 +23,6 @@ spring:
       # console:
          # enabled: true
          # path: /spring-boot-h2-console
+
+      hibernate:
+        ddl-auto: update
