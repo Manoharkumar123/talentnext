@@ -32,4 +32,4 @@ spring:
 
 application:
   them:
-    color: red
+    color: blue
