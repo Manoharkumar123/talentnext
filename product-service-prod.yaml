@@ -7,11 +7,11 @@ management:
 #Datasource configuration
 spring:
     datasource:
-       # url: jdbc:mysql://localhost:3306/your_database_name
-        url: jdbc:h2:mem:prodmphasisdb
-        username: SA
-        password:
-        driver-class-name: org.h2.Driver
+        url: jdbc:mysql://localhost:3306/prodmphasisdb
+        #url: jdbc:h2:mem:prodmphasisdb
+        username: root
+        password: manohar
+       # driver-class-name:
 
     jpa:
        properties:
@@ -19,7 +19,7 @@ spring:
                 show_sql: true
                 format_sql: true
 
-    h2:
-       console:
-          enabled: true
-          path: /spring-boot-h2-console
+   # h2:
+      # console:
+         # enabled: true
+         # path: /spring-boot-h2-console
